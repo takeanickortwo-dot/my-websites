@@ -1,2 +1,3 @@
-# my-websites
-My websites list (web version).
+# My Websites
+
+A list of my websites, as a web page. Open `index.html` in a browser.
